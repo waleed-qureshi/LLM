@@ -1,0 +1,6 @@
+llama-cpp-python
+sentence-transformers
+hnswlib
+gradio
+# Optional (if using conda): faiss-cpu
+# faiss-cpu (install via conda-forge on Windows)
